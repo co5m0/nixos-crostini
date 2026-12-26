@@ -10,7 +10,7 @@
 }:
 let
   # TODO: Replace `aldur` with the username you picked when configuring Linux in ChromeOS.
-  user = "aldur";
+  user = "co5mo";
 in
 {
   imports = [
